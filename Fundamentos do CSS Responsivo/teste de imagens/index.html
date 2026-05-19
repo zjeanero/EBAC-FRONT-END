@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            background-image: url(https://cdn.pixabay.com/photo/2024/02/23/23/58/dog-8593014_1280.jpg);
+            height: 500px;
+            width: 100%;
+            background-repeat: no-repeat;
+            background-color: red;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body>
+    <picture>
+        <source media="(max-width: 1024px)" srcset="https://cdn.pixabay.com/photo/2024/02/23/23/58/dog-8593014_1280.jpg"/>
+        <source media="(min-width: 1280px)" srcset="https://cdn.pixabay.com/photo/2024/09/01/11/36/tansy-9013813_1280.jpg"/>
+        <img src="https://cdn.pixabay.com/photo/2024/11/07/03/12/lizard-9179598_1280.jpg" alt="">
+    </picture>
+    <div></div>
+</body>
+</html>

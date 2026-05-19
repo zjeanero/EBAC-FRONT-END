@@ -1,0 +1,25 @@
+@primary-color: #182C61;
+@font-size: 16px;
+@spacing: 10px;
+
+
+.container {
+    background-color: @primary-color;
+    padding: @spacing;
+
+    .title {
+        font-size: @font-size;
+        color: #fff;
+    }
+
+    .subtitle {
+        font-size: @font-size * 0.8;
+        color: darken(@primary-color, 10%);
+    }
+}
+
+
+.custom {
+    filter: ~"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+}
+
